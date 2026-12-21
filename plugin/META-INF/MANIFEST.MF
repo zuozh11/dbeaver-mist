@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Mist for DBeaver
+Bundle-SymbolicName: io.github.zuozh11.mist;singleton:=true
+Bundle-Version: 1.0.0
+Bundle-Vendor: zuozh11
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Require-Bundle: org.eclipse.ui,
+ org.eclipse.swt,
+ org.eclipse.jface,
+ org.eclipse.ui.themes,
+ org.jkiss.dbeaver.core;bundle-version="[26.3.0,26.4.0)",
+ org.jkiss.dbeaver.ui.editors.data,
+ org.jkiss.dbeaver.model
+Bundle-ActivationPolicy: lazy
+Eclipse-PlatformFilter: (osgi.os=macosx)

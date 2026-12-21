@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="org.eclipse.e4.ui.css.swt.theme">
+    <theme id="io.github.zuozh11.mist.light" label="Mist Light · 晴空亮色"
+           os="macosx" basestylesheeturi="css/light.css"/>
+    <theme id="io.github.zuozh11.mist.dark" label="Mist Dark · 晴空深色"
+           os="macosx" basestylesheeturi="css/dark.css" isDarkTheme="true"/>
+  </extension>
+  <extension point="org.jkiss.dbeaver.resultset.presentation">
+    <presentation id="io.github.zuozh11.mist.grid" label="晴空网格"
+      description="原生数据网格，底部显示当前行详情或字段类型"
+      icon="platform:/plugin/org.jkiss.dbeaver.ui/icons/sql/grid.svg"
+      class="mist.MistGrid" type="columns" supportsRecordMode="true" supportsHints="true" order="150">
+      <objectType name="org.jkiss.dbeaver.model.exec.DBCResultSet" if="context.supportsAttributes() || context.hasRows()"/>
+    </presentation>
+  </extension>
+</plugin>

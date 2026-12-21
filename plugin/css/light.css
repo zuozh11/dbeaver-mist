@@ -1,0 +1,113 @@
+@import url("platform:/plugin/org.eclipse.ui.themes/css/e4_default_mac.css");
+@import url("platform:/plugin/org.jkiss.dbeaver.ui/css/e4-dbeaver-widgets.css");
+@import url("platform:/plugin/org.jkiss.dbeaver.core/css/e4-dbeaver_prefstyle.css");
+
+/* Workbench surfaces. Keep DBeaver's own connection-aware tab renderer. */
+.MTrimBar, .MTrimBar Composite, .MTrimBar ToolBar, .MTrimBar CLabel,
+.MToolBar, .MToolControl, .MTrimBar Label, .MTrimBar Canvas,
+.MPartStack, .MPartStack.active, .MPartStack > CTabItem,
+.MPartStack.active > CTabItem, .MPartStack Composite ToolBar,
+#org-eclipse-ui-StatusLine, #org-eclipse-ui-StatusLine CLabel {
+    background-color: #F4F7FB;
+    color: #526580;
+}
+.MPartSashContainer, .MPartSashContainer > Sash, Sash { background-color: #DBE4EF; }
+.MPart Composite, .MPart Label, .MPart CLabel, .MPart Canvas,
+.View Composite, .View Composite Tree, .View Composite Label,
+.View Composite CLabel, .View ToolBar, .View Canvas, .MPart Table,
+#org-eclipse-e4-ui-compatibility-editor Composite {
+    background-color: #F4F7FB;
+    color: #1B2D46;
+}
+.MPart Tree, .MPart Table, .MPart StyledText,
+#org-eclipse-e4-ui-compatibility-editor Canvas,
+#org-eclipse-e4-ui-compatibility-editor Canvas > *,
+#org-eclipse-e4-ui-compatibility-editor Spreadsheet {
+    background-color: #FFFFFF;
+    color: #1B2D46;
+}
+#org-jkiss-dbeaver-core-databaseNavigator,
+#org-jkiss-dbeaver-core-databaseNavigator Composite,
+#org-jkiss-dbeaver-core-databaseNavigator Tree,
+#org-jkiss-dbeaver-core-databaseNavigator ToolBar,
+#org-jkiss-dbeaver-core-databaseNavigator Composite Tree {
+    background-color: #E6EEF9;
+    color: #1B2D46;
+}
+.EditorStack, .MPartStack, .MPartStack.active, .MPartStack.active.noFocus,
+#org-eclipse-ui-editorss CTabFolder, #org-eclipse-ui-editorss CTabFolder.active,
+#org-eclipse-ui-editorss CTabFolder.coloredByConnectionType {
+    swt-tab-renderer: url('bundleclass://org.jkiss.dbeaver.core/org.jkiss.dbeaver.ui.e4.DBeaverCTabFolderRenderer');
+    swt-selected-tab-fill: #FFFFFF;
+    swt-unselected-tabs-color: #F4F7FB;
+    swt-selected-tab-highlight: #1269D9;
+    swt-outer-keyline-color: #DBE4EF;
+    swt-inner-keyline-color: #FFFFFF;
+    swt-tab-outline: #DBE4EF;
+    swt-unselected-hot-tab-color-background: #E6EEF9;
+    swt-tab-height: 30px;
+    background-color: #F4F7FB;
+    color: #526580;
+}
+.MPartStack > CTabItem:selected, .MPartStack.active > CTabItem:selected,
+#org-eclipse-ui-editorss CTabFolder CTabItem:selected {
+    color: #1269D9;
+}
+
+ColorDefinition#org-jkiss-dbeaver-ui-icons-default { color: #526580; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-secondary { color: #7285A0; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-accent { color: #1269D9; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-background { color: #F4F7FB; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-tip { color: #067C62; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-attention { color: #A1540C; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-positive { color: #067C62; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-important { color: #7044BC; }
+ColorDefinition#org-jkiss-dbeaver-ui-icons-danger { color: #C73851; }
+
+ColorDefinition#org-jkiss-dbeaver-ui-navigator-node-foreground { color: #1B2D46; }
+ColorDefinition#org-jkiss-dbeaver-ui-navigator-node-statistics-background { color: #E6EEF9; }
+ColorDefinition#org-jkiss-dbeaver-ui-navigator-node-transient-foreground { color: #526580; }
+ColorDefinition#org-jkiss-dbeaver-ui-navigator-node-new-background { color: #D9F7EA; }
+ColorDefinition#org-jkiss-dbeaver-ui-navigator-node-modified-background { color: #FFF0CF; }
+
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-cell-odd-background { color: #F7FAFE; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-cell-modified-background { color: #FFE7B8; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-cell-new-background { color: #CCF4E5; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-cell-error-background { color: #FFD1DA; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-cell-deleted-background { color: #FFDDE5; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-cell-matched-background { color: #FFECB3; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-selection-background { color: #D3E7FF; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-selection-foreground { color: #1B2D46; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-lines-normal { color: #EBF0F7; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-lines-selected { color: #1269D9; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-header-border { color: #DBE4EF; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-header-background { color: #F4F7FB; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-header-foreground { color: #526580; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-header-selected-background { color: #D3E7FF; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-null-foreground { color: #718199; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-binary-foreground { color: #A1540C; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-boolean-foreground { color: #067C62; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-datetime-foreground { color: #286987; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-numeric-foreground { color: #7044BC; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-string-foreground { color: #1B2D46; }
+ColorDefinition#org-jkiss-dbeaver-sql-resultset-color-preview-background { color: #F7FAFE; }
+
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-keyword-foreground { color: #1269D9; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-table-foreground { color: #067C62; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-schema-foreground { color: #067C62; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-column-foreground { color: #1B2D46; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-column-derived-foreground { color: #7044BC; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-table-alias-foreground { color: #067C62; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-string-foreground { color: #B0412B; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-number-foreground { color: #7044BC; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-function-foreground { color: #7044BC; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-datatype-foreground { color: #00708D; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-comment-foreground { color: #647895; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-text-foreground { color: #1B2D46; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-delimiter-foreground { color: #526580; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-parameter-foreground { color: #A1540C; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-sqlVariable-foreground { color: #A1540C; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-command-foreground { color: #1269D9; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-semanticError-foreground { color: #C73851; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-text-background { color: #FFFFFF; }
+ColorDefinition#org-jkiss-dbeaver-sql-editor-color-disabled-background { color: #F4F7FB; }

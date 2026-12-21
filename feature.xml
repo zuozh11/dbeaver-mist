@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature id="io.github.zuozh11.mist" label="Mist for DBeaver · 晴空双主题" version="1.0.0" provider-name="zuozh11" os="macosx">
+  <description>Two macOS themes and an optional row inspector for DBeaver Community 26.3.x.</description>
+  <license>Free to use, modify and redistribute with attribution. Provided without warranty.</license>
+  <plugin id="io.github.zuozh11.mist" version="1.0.0" download-size="0" install-size="0" unpack="false"/>
+</feature>
