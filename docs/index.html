@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mist · 晴空 | DBeaver 更新站点</title>
+<style>
+:root{color-scheme:light dark;--bg:#e6eef9;--panel:#fff;--ink:#1b2d46;--sub:#526580;--blue:#1269d9;--field:#f4f7fb}
+@media(prefers-color-scheme:dark){:root{--bg:#101a29;--panel:#1d2b42;--ink:#dfe9f8;--sub:#a9bdd9;--blue:#76b4ff;--field:#151e2c}}
+*{box-sizing:border-box}body{margin:0;padding:8vw 18px;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,sans-serif}main{max-width:680px;margin:auto;background:var(--panel);padding:clamp(20px,5vw,48px);border-radius:22px;box-shadow:0 20px 70px #12254612}h1{font-size:34px;letter-spacing:-1px;margin:0}p{color:var(--sub);margin:5px 0 22px}a{color:var(--blue);text-underline-offset:4px}div{display:flex;gap:8px;flex-wrap:wrap}input,button{border-radius:9px;border:0;padding:13px}input{background:var(--field);color:var(--ink);font:14px monospace;min-width:0;flex:1 1 310px}button{background:#1269d9;color:white;cursor:pointer;font-size:14px}ol{padding-left:1.45em;margin:24px 0}li{margin:8px 0}footer{font-size:14px;display:flex;gap:24px;flex-wrap:wrap}
+</style>
+<main>
+<h1>Mist · 晴空</h1>
+<p>DBeaver Community 26.3.x　/　macOS　/　1.0.0 预发布版</p>
+<div><input readonly aria-label="P2 更新站点" value="https://zuozh11.github.io/dbeaver-mist/" onclick="this.select()"><button type="button">复制安装地址</button></div>
+<ol>
+<li>打开 DBeaver「帮助 → 安装新软件」，在 <b>Work with</b> 粘贴上方地址，按回车。</li>
+<li>展开「Mist · DBeaver 晴空」，勾选「晴空双主题」，按向导安装并重启。</li>
+<li>打开「设置 → 用户界面 → 外观」，选择 Mist Light 或 Mist Dark。需要底部行详情时，在结果视图里选「晴空网格」。</li>
+</ol>
+<p>当前版本未签名，请核对来源。主题及网格的实机视觉验收尚未完成。</p>
+<footer><a href="https://github.com/zuozh11/dbeaver-mist#readme">安装、更新与卸载</a><a href="https://github.com/zuozh11/dbeaver-mist/releases/tag/v1.0.0">离线安装包</a></footer>
+</main>
+<script>
+const input=document.querySelector('input');
+document.querySelector('button').onclick=async function(){
+  try{await navigator.clipboard.writeText(input.value);this.textContent='已复制'}
+  catch{input.select();this.textContent='按 ⌘ C 复制'}
+}
+</script></html>
