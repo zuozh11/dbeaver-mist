@@ -1,8 +1,8 @@
 # Mist · 晴空
 
-DBeaver Community 的 macOS 界面插件。一次安装即可获得 **Mist Light 晴空亮色**、**Mist Dark 晴空深色** 和可选的 **晴空网格**。只想换肤的话，继续用原生网格即可。
+DBeaver Community 的 macOS 界面插件。一次安装即可获得 **Mist Light 晴空亮色**、**Mist Dark 石墨** 和可选的 **晴空网格**。只想换肤的话，继续用原生网格即可。
 
-**适用范围**　macOS · DBeaver Community 26.3.x · [v1.0.0 预发布版](https://github.com/zuozh11/dbeaver-mist/releases/tag/v1.0.0)
+**适用范围**　macOS · DBeaver Community 26.3.x · [v1.0.1 预发布版](https://github.com/zuozh11/dbeaver-mist/releases/tag/v1.0.1)
 
 ## 在线安装
 
@@ -24,7 +24,7 @@ https://zuozh11.github.io/dbeaver-mist/
 | 选择 | 导航区 | 数据区 | SQL 高亮 |
 | --- | --- | --- | --- |
 | Mist Light · 晴空亮色 | 雾蓝 | 白底、浅蓝选区 | 蓝色关键字、紫色函数、青绿表名 |
-| Mist Dark · 晴空深色 | 深蓝灰 | 墨蓝底、蓝色选区 | 浅蓝关键字、淡紫函数、薄荷绿表名 |
+| Mist Dark · 石墨 | 石墨灰 | 近黑底、灰紫选区 | 淡紫关键字、暖橙字符串、浅灰表名 |
 
 两套主题沿用系统窗口、DBeaver 工具栏和连接标签。手动指定的字体、配色、连接类型颜色和 macOS 系统控件会影响最终显示。插件不修改数据库连接、事务设置或 SQL 脚本。
 
@@ -37,6 +37,8 @@ https://zuozh11.github.io/dbeaver-mist/
 - 需要更多纵向空间时，切回普通 **网格**。记录模式下需先切回表格模式才能查看行详情。
 
 ## 更新与卸载
+
+**从 1.0.0 升级**　打开「帮助 → 检查更新」，只勾选 Mist 1.0.1。重启后原来的深色主题会沿用同一主题 ID，名称变为 Mist Dark · 石墨。若旧颜色仍在，切到内置主题应用一次，再切回石墨并重启。亮色主题保持不变。
 
 **更新**　保留上面的更新站点，以后用 **帮助 → 检查更新**。也可以重新打开安装向导，使用同一个地址查看新版本。无需先卸载。
 
@@ -53,12 +55,12 @@ https://zuozh11.github.io/dbeaver-mist/
 
 ### 离线安装
 
-从 [GitHub Release 下载 ZIP](https://github.com/zuozh11/dbeaver-mist/releases/download/v1.0.0/Mist-DBeaver-1.0.0.zip)，无需解压。打开 **帮助 → 安装新软件 → 添加… → 归档…（Archive…）**，选择 ZIP，从在线安装的第 2 步继续。
+从 [GitHub Release 下载 ZIP](https://github.com/zuozh11/dbeaver-mist/releases/download/v1.0.1/Mist-DBeaver-1.0.1.zip)，无需解压。打开 **帮助 → 安装新软件 → 添加… → 归档…（Archive…）**，选择 ZIP，从在线安装的第 2 步继续。
 
-可在下载目录运行 `shasum -a 256 Mist-DBeaver-1.0.0.zip`，核对 v1.0.0 文件摘要。
+可在下载目录运行 `shasum -a 256 Mist-DBeaver-1.0.1.zip`，核对 v1.0.1 文件摘要。
 
 ```text
-09f803b0b66772c6a2b22d6a5d7a86e95d0adea59e898aeeb614c0602480faba
+5881ccad7392ec695df5e347ab99de7430950af4917513be62b6c39c01d4d5eb
 ```
 
 ## 验证范围与构建

@@ -7,7 +7,7 @@ B=$(mktemp -d)
 trap 'rm -rf "$B"' EXIT
 mkdir -p "$B"/{repo,source/plugins,source/features,classes,home}
 id=io.github.zuozh11.mist
-ver=1.0.0
+ver=1.0.1
 "$J/bin/javac" -encoding UTF-8 -proc:none -cp "$E/plugins/*" -d "$B/classes" src/*.java
 "$J/bin/jar" cfm "$B/source/plugins/${id}_$ver.jar" plugin/META-INF/MANIFEST.MF -C plugin plugin.xml -C plugin css -C "$B/classes" .
 "$J/bin/jar" cf "$B/source/features/${id}_$ver.jar" feature.xml

@@ -4,7 +4,7 @@
   <extension point="org.eclipse.e4.ui.css.swt.theme">
     <theme id="io.github.zuozh11.mist.light" label="Mist Light · 晴空亮色"
            os="macosx" basestylesheeturi="css/light.css"/>
-    <theme id="io.github.zuozh11.mist.dark" label="Mist Dark · 晴空深色"
+    <theme id="io.github.zuozh11.mist.dark" label="Mist Dark · 石墨"
            os="macosx" basestylesheeturi="css/dark.css" isDarkTheme="true"/>
   </extension>
   <extension point="org.jkiss.dbeaver.resultset.presentation">

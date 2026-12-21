@@ -81,17 +81,17 @@ public final class MistGrid extends SpreadsheetPresentation {
         if (w < 40) return;
         boolean dark = grid.getBackground().getGreen() < 138;
         // SWT 4.17+ colors do not own native handles.
-        Color bg = dark ? new Color(26,36,53) : new Color(247,250,255);
-        Color edge = dark ? new Color(49,65,87) : new Color(218,228,241);
-        Color muted = dark ? new Color(164,184,210) : new Color(83,103,130);
-        Color accent = dark ? new Color(126,187,255) : new Color(12,99,209);
-        Color ink = dark ? new Color(225,235,249) : new Color(27,44,68);
+        Color bg = dark ? new Color(25,26,32) : new Color(247,250,255);
+        Color edge = dark ? new Color(45,46,54) : new Color(218,228,241);
+        Color muted = dark ? new Color(173,176,191) : new Color(83,103,130);
+        Color accent = dark ? new Color(167,162,255) : new Color(12,99,209);
+        Color ink = dark ? new Color(224,225,234) : new Color(27,44,68);
         gc.setAntialias(SWT.ON);
         gc.setBackground(bg);
         gc.fillRectangle(strip.getClientArea());
         gc.setForeground(edge);
         gc.drawLine(0, 0, w, 0);
-        gc.setBackground(dark ? new Color(39,65,98) : new Color(222,237,255));
+        gc.setBackground(dark ? new Color(48,45,75) : new Color(222,237,255));
         gc.fillRoundRectangle(metadata ? 10 : 64, 6, metadata ? 50 : 64, 25, 12, 12);
         text(gc, "字段", 22, 10, metadata ? accent : muted);
         text(gc, "行详情", 76, 10, metadata ? muted : accent);

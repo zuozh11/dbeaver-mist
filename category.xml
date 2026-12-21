@@ -1,5 +1,5 @@
 <site>
-  <feature id="io.github.zuozh11.mist" version="1.0.0" url="features/io.github.zuozh11.mist_1.0.0.jar">
+  <feature id="io.github.zuozh11.mist" version="1.0.1" url="features/io.github.zuozh11.mist_1.0.1.jar">
     <category name="mist"/>
   </feature>
   <category-def name="mist" label="Mist · DBeaver 晴空"/>
